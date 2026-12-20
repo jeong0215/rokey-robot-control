@@ -11,8 +11,8 @@ def generate_launch_description():
     return LaunchDescription([
         Node(
             package='rokey_robot_control',
-            executable='velocity_limiter',
-            name='velocity_limiter',
+            executable='emergency_stop',
+            name='emergency_stop',
             output='screen',
             parameters=[params],
         ),
